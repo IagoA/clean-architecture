@@ -7,3 +7,6 @@ class User:
         self.username = username
         self.password = password
         self.department = department
+
+    def login(self, password):
+        return self.password == password
